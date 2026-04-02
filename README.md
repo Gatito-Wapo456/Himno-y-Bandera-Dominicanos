@@ -1,0 +1,1 @@
+Este proyecto corresponde a la primerisima tarea de introduccion a la programacion, semestre 2024-20, se trata de un programa que imprime en pantalla estrofas del himno nacional dominicano y al final muestra la bandera, C++
